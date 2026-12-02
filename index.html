@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duelo de Teyvat — Genshin Impact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">UM JOGO DE CARTAS DE TEYVAT</p>
+      <h1>Duelo de <span>Teyvat</span></h1>
+      <p class="intro">Escolha um personagem e enfrente a carta do computador!</p>
+    </header>
+
+    <section class="placar" aria-label="Placar">
+      <div><span>Você</span><strong id="pontosJogador">0</strong></div>
+      <div class="versus">VS</div>
+      <div><span>Computador</span><strong id="pontosComputador">0</strong></div>
+    </section>
+
+    <section class="arena">
+      <div class="lado">
+        <h2>Sua carta</h2>
+        <div id="cartaJogador" class="carta-vazia">Escolha uma carta abaixo</div>
+      </div>
+      <div class="selo">⚔</div>
+      <div class="lado">
+        <h2>Carta adversária</h2>
+        <div id="cartaComputador" class="carta-vazia">Aguardando duelo...</div>
+      </div>
+    </section>
+
+    <section class="mensagem" aria-live="polite">
+      <h2 id="resultado">Escolha seu personagem!</h2>
+      <p id="detalhes">O personagem com maior ATQ vence a rodada. Em caso de empate, vence quem tiver mais VIDA.</p>
+    </section>
+
+    <section class="escolha">
+      <h2>Escolha sua carta</h2>
+      <div id="cartas" class="grade-cartas"></div>
+    </section>
+
+    <button id="reiniciar" class="botao-secundario">Reiniciar placar</button>
+    <footer>Projeto de fã, sem vínculo oficial com HoYoverse.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
